@@ -4,7 +4,7 @@
     "category": "Accounting/Localizations",
     "summary": "Thin-plugin exporter from Odoo 18/19/20 invoices and stock pickings to SIDUNEAWorld, CAMCIS/WCO v3, UNI-PASS, EU NCTS P5, CargoWise, and EDIFACT CUSDEC.",
     "description": "Adds CustomsBridge API Key settings and a deterministic Export Customs XML wizard on account.move and stock.picking, with live T1 Double-Duty Transit Shield.",
-    "author": "Bigde",
+    "author": "BIGDE",
     "website": "https://customs.bigde.live",
     "live_test_url": "https://customs.bigde.live/",
     "license": "LGPL-3",
