@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_bigde_customs_export_wizard_form" model="ir.ui.view">
+    <field name="name">bigde.customs.export.wizard.form</field>
+    <field name="model">bigde.customs.export.wizard</field>
+    <field name="arch" type="xml">
+      <form string="Exportar Cadena XML Aduanero (CustomsBridge v2.0)">
+        <group>
+          <group string="Paso 1 (Obligatorio)">
+            <field name="target_format"/>
+            <field name="step_role_1"/>
+          </group>
+          <group string="Pasos Encadenados (Opcionales)">
+            <field name="target_format_2"/>
+            <field name="step_role_2"/>
+            <field name="target_format_3"/>
+            <field name="step_role_3"/>
+          </group>
+        </group>
+        <group>
+          <field name="regime_code"/>
+          <field name="guarantee_reference"/>
+        </group>
+        <group invisible="not output_file">
+          <field name="audit_status"/>
+          <field name="audit_summary"/>
+          <field name="output_filename" invisible="1"/>
+          <field name="output_file" filename="output_filename"/>
+        </group>
+        <footer>
+          <button name="action_export_customs_xml" string="Generar XML / Paquete ZIP" type="object" class="btn-primary"/>
+          <button string="Cerrar" class="btn-secondary" special="cancel"/>
+        </footer>
+      </form>
+    </field>
+  </record>
+</odoo>
