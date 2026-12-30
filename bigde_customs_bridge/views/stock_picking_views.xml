@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_picking_form_customs_bridge" model="ir.ui.view">
+    <field name="name">stock.picking.form.customs.bridge</field>
+    <field name="model">stock.picking</field>
+    <field name="inherit_id" ref="stock.view_picking_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//header" position="inside">
+        <button name="%(bigde_customs_bridge.action_open_customs_wizard_picking)d"
+                string="Exportar XML Aduanero (SIDUNEA / CAMCIS / NCTS / CargoWise)"
+                type="action"
+                class="btn-secondary"/>
+      </xpath>
+    </field>
+  </record>
+  <record id="action_open_customs_wizard_picking" model="ir.actions.act_window">
+    <field name="name">Exportar XML Aduanero</field>
+    <field name="res_model">bigde.customs.export.wizard</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+    <field name="context">{'default_res_model': 'stock.picking', 'default_res_id': active_id}</field>
+  </record>
+</odoo>
